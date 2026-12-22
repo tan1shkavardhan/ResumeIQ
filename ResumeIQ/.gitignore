@@ -1,0 +1,19 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+# Generated reports
+resumeiq_report.json
+
+
+copy .env.example .env
